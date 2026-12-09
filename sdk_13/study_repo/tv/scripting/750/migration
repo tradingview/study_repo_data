@@ -1,0 +1,17 @@
+{
+  "pkgName" : "tv-scripting",
+  "studyMigrations" : [
+    {
+      "rules" : [
+        {
+          "action" : "removeVal",
+          "inputId" : "conversion_transactions",
+          "type" : "inputRemoved"
+        }
+      ],
+      "studyId" : "Portfolio@tv-scripting"
+    }
+  ],
+  "versFrom" : "749",
+  "versTo" : "750"
+}
