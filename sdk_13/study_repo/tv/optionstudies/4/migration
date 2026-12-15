@@ -1,0 +1,17 @@
+{
+  "pkgName" : "tv-optionstudies",
+  "studyMigrations" : [
+    {
+      "rules" : [
+        {
+          "action" : "removeVal",
+          "inputId" : "source",
+          "type" : "inputRemoved"
+        }
+      ],
+      "studyId" : "OptionsVolumeProfile@tv-optionstudies"
+    }
+  ],
+  "versFrom" : "3",
+  "versTo" : "4"
+}
